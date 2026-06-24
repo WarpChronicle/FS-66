@@ -2,7 +2,12 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/L_03.iml" filepath="$PROJECT_DIR$/.idea/L_03.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/L_02.iml" filepath="$PROJECT_DIR$/.idea/L_02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../L_01/.idea/untitled1.iml" filepath="$PROJECT_DIR$/../L_01/.idea/untitled1.iml" />
+>>>>>>> 468a5b3b751af05c4c0e30ff141077a5597417aa
     </modules>
   </component>
 </project>
